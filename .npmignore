@@ -3,4 +3,5 @@ babel.config.json
 ISSUE_TEMPLATE.md
 demo
 eslint.config.js
-node_modules
+package.*
+SECURITY.md
