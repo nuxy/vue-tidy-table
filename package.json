@@ -28,7 +28,7 @@
   "author": "Marc S. Brooks <devel@mbrooks.info> (https://mbrooks.info)",
   "license": "MIT",
   "dependencies": {
-    "tidy-table": "^4.0.12",
+    "tidy-table": "^4.1.0",
     "vue": "^3.5.31"
   },
   "devDependencies": {
